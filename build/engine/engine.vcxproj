@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\include\engine\asset_loader\AssetLoader.h" />
+    <ClInclude Include="..\..\include\engine\core\Check.h" />
+    <ClInclude Include="..\..\include\engine\core\ItemManager.h" />
+    <ClInclude Include="..\..\include\engine\core\NonCopyable.h" />
+    <ClInclude Include="..\..\include\engine\core\Types.h" />
+    <ClInclude Include="..\..\include\engine\Engine.h" />
+    <ClInclude Include="..\..\include\engine\factory\Factory.h" />
+    <ClInclude Include="..\..\include\engine\factory\geometry\GeometryFactory.h" />
+    <ClInclude Include="..\..\include\engine\factory\material\MaterialFactory.h" />
+    <ClInclude Include="..\..\include\engine\factory\material\FlatColorMaterialModel.h" />
+    <ClInclude Include="..\..\include\engine\factory\material\MaterialModel.h" />
+    <ClInclude Include="..\..\include\engine\factory\material\MaterialPassIndex.h" />
+    <ClInclude Include="..\..\include\engine\factory\material\PhongMaterialModel.h" />
+    <ClInclude Include="..\..\include\engine\factory\render_pass\RenderPassFactory.h" />
+    <ClInclude Include="..\..\include\engine\factory\scene\SceneFactory.h" />
+    <ClInclude Include="..\..\include\engine\factory\shader\PhongShaderModel.h" />
+    <ClInclude Include="..\..\include\engine\factory\texture\TextureFactory.h" />
+    <ClInclude Include="..\..\include\engine\graphics\RenderModes.h" />
+    <ClInclude Include="..\..\include\engine\graphics\framebuffer\Framebuffer.h" />
+    <ClInclude Include="..\..\include\engine\graphics\framebuffer\FramebufferManager.h" />
+    <ClInclude Include="..\..\include\engine\graphics\framebuffer\TextureFramebuffer.h" />
+    <ClInclude Include="..\..\include\engine\graphics\geometry\Geometry.h" />
+    <ClInclude Include="..\..\include\engine\graphics\geometry\GeometryManager.h" />
+    <ClInclude Include="..\..\include\engine\graphics\geometry\VertexFormat.h" />
+    <ClInclude Include="..\..\include\engine\graphics\GraphicsDevice.h" />
+    <ClInclude Include="..\..\include\engine\graphics\shader\Shader.h" />
+    <ClInclude Include="..\..\include\engine\graphics\shader\BindingT.h" />
+    <ClInclude Include="..\..\include\engine\graphics\shader\ShaderManager.h" />
+    <ClInclude Include="..\..\include\engine\graphics\shader\ShaderParameters.h" />
+    <ClInclude Include="..\..\include\engine\graphics\shader\ShaderUniformBuffer.h" />
+    <ClInclude Include="..\..\include\engine\graphics\shader\ShaderUniformBufferManager.h" />
+    <ClInclude Include="..\..\include\engine\graphics\texture\Texture.h" />
+    <ClInclude Include="..\..\include\engine\graphics\texture\Texture2.h" />
+    <ClInclude Include="..\..\include\engine\graphics\texture\TextureCubemap.h" />
+    <ClInclude Include="..\..\include\engine\graphics\texture\TextureManager.h" />
+    <ClInclude Include="..\..\include\engine\graphics\texture\TextureParameters.h" />
+    <ClInclude Include="..\..\include\engine\math\Aabb.h" />
+    <ClInclude Include="..\..\include\engine\math\Color.h" />
+    <ClInclude Include="..\..\include\engine\math\Functions.h" />
+    <ClInclude Include="..\..\include\engine\math\Constants.h" />
+    <ClInclude Include="..\..\include\engine\math\Matrix3.h" />
+    <ClInclude Include="..\..\include\engine\math\Matrix4.h" />
+    <ClInclude Include="..\..\include\engine\math\Rectangle.h" />
+    <ClInclude Include="..\..\include\engine\math\Rng.h" />
+    <ClInclude Include="..\..\include\engine\math\Point2.h" />
+    <ClInclude Include="..\..\include\engine\math\Vector2.h" />
+    <ClInclude Include="..\..\include\engine\math\Vector2T.h" />
+    <ClInclude Include="..\..\include\engine\math\Vector3.h" />
+    <ClInclude Include="..\..\include\engine\renderer\material\Material.h" />
+    <ClInclude Include="..\..\include\engine\renderer\material\MaterialPass.h" />
+    <ClInclude Include="..\..\include\engine\renderer\objects\RenderGeometry.h" />
+    <ClInclude Include="..\..\include\engine\renderer\objects\RenderGeometryGroup.h" />
+    <ClInclude Include="..\..\include\engine\renderer\objects\RenderObject.h" />
+    <ClInclude Include="..\..\include\engine\renderer\Renderer.h" />
+    <ClInclude Include="..\..\include\engine\renderer\RenderPass.h" />
+    <ClInclude Include="..\..\include\engine\renderer\shader\RendererBinding.h" />
+    <ClInclude Include="..\..\include\engine\renderer\shader\ShaderRendererBinding.h" />
+    <ClInclude Include="..\..\include\engine\renderer\shader\ShaderUniformBufferRendererBinding.h" />
+    <ClInclude Include="..\..\include\engine\renderer\shader\ShaderUniformBufferSet.h" />
+    <ClInclude Include="..\..\include\engine\renderer\texture\TextureSet.h" />
+    <ClInclude Include="..\..\include\engine\renderer\viewpoint\Viewpoint.h" />
+    <ClInclude Include="..\..\include\engine\scene\camera\Camera.h" />
+    <ClInclude Include="..\..\include\engine\scene\camera\CameraController.h" />
+    <ClInclude Include="..\..\include\engine\scene\nodes\GeometryNode.h" />
+    <ClInclude Include="..\..\include\engine\scene\nodes\LightNode.h" />
+    <ClInclude Include="..\..\include\engine\scene\nodes\SceneNode.h" />
+    <ClInclude Include="..\..\include\engine\scene\nodes\ShadowMap.h" />
+    <ClInclude Include="..\..\include\engine\scene\Scene.h" />
+    <ClInclude Include="..\..\include\engine\scene\shader\SceneShaderBinding.h" />
+    <ClInclude Include="..\..\include\engine\scene\shader\SceneBinding.h" />
+    <ClInclude Include="..\..\include\engine\scene\texture\SceneTextureSetBinding.h" />
+    <ClInclude Include="..\..\include\engine\window\Event.h" />
+    <ClInclude Include="..\..\include\engine\window\EventHandler.h" />
+    <ClInclude Include="..\..\include\engine\window\Keycodes.h" />
+    <ClInclude Include="..\..\include\engine\window\Window.h" />
+    <ClInclude Include="..\..\src\engine\core\File.h" />
+    <ClInclude Include="..\..\src\engine\core\FPSCounter.h" />
+    <ClInclude Include="..\..\src\engine\core\ItemManagerT.h" />
+    <ClInclude Include="..\..\src\engine\EngineC.h" />
+    <ClInclude Include="..\..\src\engine\factory\FactoryC.h" />
+    <ClInclude Include="..\..\src\engine\factory\geometry\GeometryFactoryC.h" />
+    <ClInclude Include="..\..\src\engine\factory\material\FlatColorMaterialModelC.h" />
+    <ClInclude Include="..\..\src\engine\factory\material\MaterialFactoryC.h" />
+    <ClInclude Include="..\..\src\engine\factory\material\MaterialModelT.h" />
+    <ClInclude Include="..\..\src\engine\factory\material\PhongMaterialModelC.h" />
+    <ClInclude Include="..\..\src\engine\factory\render_pass\RenderPassFactoryC.h" />
+    <ClInclude Include="..\..\src\engine\factory\scene\SceneFactoryC.h" />
+    <ClInclude Include="..\..\src\engine\factory\scene\ShadowMapC.h" />
+    <ClInclude Include="..\..\src\engine\factory\shader\DepthShader.h" />
+    <ClInclude Include="..\..\src\engine\factory\shader\FlatColorShader.h" />
+    <ClInclude Include="..\..\src\engine\factory\shader\PhongShaderModelC.h" />
+    <ClInclude Include="..\..\src\engine\factory\texture\TextureFactoryC.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\framebuffer\FramebufferBackupOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\framebuffer\TextureFramebufferOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\framebuffer\WindowFramebufferOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\GeometryOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\DeviceOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\shader\ShaderOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\shader\ShaderUniformBufferOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\texture\Texture2OpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\texture\TextureBackupOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\texture\TextureCubemapOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\backends\opengl\texture\TextureTOpenGL.h" />
+    <ClInclude Include="..\..\src\engine\graphics\framebuffer\FramebufferManagerC.h" />
+    <ClInclude Include="..\..\src\engine\graphics\framebuffer\TextureFramebufferBase.h" />
+    <ClInclude Include="..\..\src\engine\graphics\framebuffer\WindowFramebufferBase.h" />
+    <ClInclude Include="..\..\src\engine\graphics\geometry\GeometryManagerC.h" />
+    <ClInclude Include="..\..\src\engine\graphics\GraphicsDeviceBase.h" />
+    <ClInclude Include="..\..\src\engine\graphics\shader\ShaderBindingT.h" />
+    <ClInclude Include="..\..\src\engine\graphics\shader\ShaderArguments.h" />
+    <ClInclude Include="..\..\src\engine\graphics\shader\ShaderManagerC.h" />
+    <ClInclude Include="..\..\src\engine\graphics\shader\ShaderUniformBufferBindingT.h" />
+    <ClInclude Include="..\..\src\engine\graphics\shader\ShaderUniformBufferManagerC.h" />
+    <ClInclude Include="..\..\src\engine\graphics\texture\stb_image.h" />
+    <ClInclude Include="..\..\src\engine\graphics\texture\TextureManagerC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\material\MaterialC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\material\MaterialPassC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\objects\RenderGeometryC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\objects\RenderGeometryGroupC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\RendererC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\render_pass\DepthSortedRenderPassC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\render_pass\RenderPassC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\shader\ShaderRendererBindingC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\shader\ShaderUniformBufferRendererBindingC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\shader\ShaderUniformBufferSetC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\texture\TextureSetC.h" />
+    <ClInclude Include="..\..\src\engine\renderer\viewpoint\ViewpointC.h" />
+    <ClInclude Include="..\..\src\engine\scene\camera\CameraC.h" />
+    <ClInclude Include="..\..\src\engine\scene\camera\CameraViewpointC.h" />
+    <ClInclude Include="..\..\src\engine\scene\camera\FPSCameraControllerC.h" />
+    <ClInclude Include="..\..\src\engine\scene\camera\MouseCameraControllerC.h" />
+    <ClInclude Include="..\..\src\engine\scene\nodes\GeometryNodeC.h" />
+    <ClInclude Include="..\..\src\engine\scene\nodes\GroupNodeC.h" />
+    <ClInclude Include="..\..\src\engine\scene\nodes\LightNodeC.h" />
+    <ClInclude Include="..\..\src\engine\scene\nodes\SceneNodeT.h" />
+    <ClInclude Include="..\..\src\engine\scene\SceneC.h" />
+    <ClInclude Include="..\..\src\engine\scene\shader\SceneShaderBindingC.h" />
+    <ClInclude Include="..\..\src\engine\scene\texture\SceneTextureSetBindingC.h" />
+    <ClInclude Include="..\..\src\engine\window\WindowC.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\src\engine\core\File.cpp" />
+    <ClCompile Include="..\..\src\engine\core\FPSCounter.cpp" />
+    <ClCompile Include="..\..\src\engine\EngineC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\FactoryC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\geometry\GeometryFactoryC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\material\FlatColorMaterialModelC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\material\MaterialFactoryC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\material\PhongMaterialModelC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\render_pass\RenderPassFactoryC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\scene\SceneFactoryC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\scene\ShadowMapC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\shader\DepthShader.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\shader\FlatColorShader.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\shader\PhongShaderModelC.cpp" />
+    <ClCompile Include="..\..\src\engine\factory\texture\TextureFactoryC.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\backends\opengl\framebuffer\TextureFramebufferOpenGL.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\backends\opengl\GeometryOpenGL.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\backends\opengl\DeviceOpenGL.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\backends\opengl\shader\ShaderOpenGL.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\backends\opengl\shader\ShaderUniformBufferOpenGL.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\backends\opengl\texture\Texture2OpenGL.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\backends\opengl\texture\TextureCubemapOpenGL.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\backends\opengl\texture\TextureTOpenGL.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\framebuffer\FramebufferManagerC.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\framebuffer\TextureFramebufferBase.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\geometry\GeometryManagerC.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\GraphicsDeviceBase.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\shader\ShaderArguments.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\shader\ShaderManagerC.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\shader\ShaderUniformBufferManagerC.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\texture\stb_image.cpp" />
+    <ClCompile Include="..\..\src\engine\graphics\texture\TextureManagerC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\material\MaterialC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\material\MaterialPassC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\objects\RenderGeometryC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\RendererC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\render_pass\DepthSortedRenderPassC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\render_pass\RenderPassC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\shader\ShaderRendererBindingC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\shader\ShaderUniformBufferRendererBindingC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\shader\ShaderUniformBufferSetC.cpp" />
+    <ClCompile Include="..\..\src\engine\renderer\texture\TextureSetC.cpp" />
+    <ClCompile Include="..\..\src\engine\scene\camera\CameraC.cpp" />
+    <ClCompile Include="..\..\src\engine\scene\camera\FPSCameraControllerC.cpp" />
+    <ClCompile Include="..\..\src\engine\scene\camera\MouseCameraControllerC.cpp" />
+    <ClCompile Include="..\..\src\engine\scene\SceneC.cpp" />
+    <ClCompile Include="..\..\src\engine\scene\shader\SceneShaderBindingC.cpp" />
+    <ClCompile Include="..\..\src\engine\scene\texture\SceneTextureSetBindingC.cpp" />
+    <ClCompile Include="..\..\src\engine\window\WindowC.cpp" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{311FAC3F-AB40-49E8-8C3F-34270879CDF4}</ProjectGuid>
+    <RootNamespace>glad</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>..\lib\$(Configuration)-$(Platform)\$(ProjectName)\</OutDir>
+    <IntDir>..\temp\$(Configuration)-$(Platform)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>..\lib\$(Configuration)-$(Platform)\$(ProjectName)\</OutDir>
+    <IntDir>..\temp\$(Configuration)-$(Platform)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile />
+      <AdditionalIncludeDirectories>../../include/;../../3rd_party/assimp/include</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>
+      </PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile />
+      <AdditionalIncludeDirectories>../../include/;../../3rd_party/assimp/include</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>
+      </SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
